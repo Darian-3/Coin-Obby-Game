@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Coin Tower Obby</title>
+<meta name="claude:search" content="Coin Tower Obby ist ein buntes 3D-Turm-Kletterspiel (Obby) für Kinder. Man springt über Plattformen nach oben, sammelt Münzen und kauft Power-ups.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="https://www.youtube.com/game_api/v1"></script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud" hidden>
+  <div class="pill">📏 <b id="h"></b></div>
+  <div class="pill">🏆 <b id="rec"></b></div>
+  <div class="pill right">🪙 <b id="coins"></b></div>
+  <button id="shop" aria-label="Shop">🛒</button>
+  <button id="open" aria-label="Pause">⏸</button>
+  <div id="prog"><u id="fill"></u><s id="mark"></s></div>
+  <div id="power"></div>
+</div>
+<div id="toast"></div>
+<div id="touch" hidden><div id="stick"><span></span></div><button id="jump">⬆</button></div>
+<div id="menu"><div class="card">
+  <h1>Coin Tower Obby</h1>
+  <p id="stats">Lädt …</p>
+  <button id="play" disabled>▶ Spielen</button>
+  <nav>
+    <button data-tab="char">🧒 Figur</button>
+    <button data-tab="shop">👕 Shop</button>
+    <button data-tab="quest">🎯 Aufgaben</button>
+    <button data-tab="set">⚙️ Einstellungen</button>
+  </nav>
+  <div id="panel"></div>
+</div></div>
+<script src="vendor/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
